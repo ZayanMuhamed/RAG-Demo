@@ -1,0 +1,22 @@
+| ID | Dish Name            | Category     | Vegetarian | Description                                                   |
+| -- | -------------------- | ------------ | ---------- | ------------------------------------------------------------- |
+| 1  | Paneer Butter Masala | Main Course  | Yes        | Soft paneer cooked in a rich tomato and butter gravy          |
+| 2  | Vegetable Biryani    | Rice         | Yes        | Fragrant basmati rice cooked with mixed vegetables and spices |
+| 3  | Masala Dosa          | South Indian | Yes        | Crispy dosa filled with spiced potato masala                  |
+| 4  | Idli Sambar          | South Indian | Yes        | Soft steamed idlis served with sambar and chutney             |
+| 5  | Gobi Manchurian      | Starter      | Yes        | Crispy cauliflower tossed in Indo-Chinese Manchurian sauce    |
+| 6  | Veg Fried Rice       | Rice         | Yes        | Fried rice prepared with vegetables and aromatic spices       |
+| 7  | Palak Paneer         | Main Course  | Yes        | Paneer cooked in a creamy spinach-based gravy                 |
+| 8  | Chana Masala         | Main Course  | Yes        | Chickpeas cooked with onion, tomato and Indian spices         |
+| 9  | Aloo Gobi            | Main Course  | Yes        | Potato and cauliflower cooked with traditional spices         |
+| 10 | Veg Noodles          | Chinese      | Yes        | Stir-fried noodles with fresh vegetables                      |
+| 11 | Mushroom Pepper Fry  | Starter      | Yes        | Mushrooms sautéed with black pepper and Indian spices         |
+| 12 | Paneer Tikka         | Starter      | Yes        | Marinated paneer grilled with peppers and onions              |
+| 13 | Vegetable Korma      | Main Course  | Yes        | Mixed vegetables cooked in a creamy coconut-based gravy       |
+| 14 | Dal Tadka            | Main Course  | Yes        | Yellow lentils tempered with garlic, cumin and spices         |
+| 15 | Sambar Rice          | Rice         | Yes        | Rice mixed with flavorful vegetable sambar                    |
+| 16 | Veg Pulao            | Rice         | Yes        | Basmati rice cooked with vegetables and mild spices           |
+| 17 | Tomato Soup          | Soup         | Yes        | Fresh tomato soup seasoned with herbs and spices              |
+| 18 | Ghee Roast Dosa      | South Indian | Yes        | Crispy dosa roasted with ghee and served with chutney         |
+| 19 | Vegetable Cutlet     | Starter      | Yes        | Crispy cutlet made with mashed vegetables and spices          |
+| 20 | Curd Rice            | Rice         | Yes        | Soft rice mixed with yogurt and mild seasoning                |
